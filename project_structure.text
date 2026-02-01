@@ -1,0 +1,24 @@
+- index.html
+- package-lock.json
+- package.json
+- public
+  - images
+    - Background_2.png
+    - Circle_1.png
+    - Square_1.png
+    - Squirrel_Happy.png
+    - Squirrel_Normal.png
+    - Squirrel_Normal_2.png
+    - Squirrel_Normal_3.png
+    - Squirrel_Smile.png
+    - Squirrel_Smile_2.png
+    - Squirrel_Smile_3.png
+    - Start_Button_1.png
+    - Star_1.png
+    - Triangle_1.png
+    - Vol_Button_1.png
+- src
+  - App.css
+  - App.jsx
+  - index.jsx
+- vite.config.js
